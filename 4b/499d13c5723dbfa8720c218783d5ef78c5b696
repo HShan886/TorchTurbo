@@ -1,0 +1,16 @@
+scripts/runs/deps/lf_deps.sh
+  h_ec641ad0782950 7,10-23,25,27
+scripts/runs/deps/swift_deps.sh
+  h_ec641ad0782950 8-19,21-26,28
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "4b499d13c5723dbfa8720c218783d5ef78c5b696",
+  "prompts": {},
+  "humans": {
+    "h_ec641ad0782950": {
+      "author": "山诺 <haishan.fhs@antgroup.com>"
+    }
+  }
+}
