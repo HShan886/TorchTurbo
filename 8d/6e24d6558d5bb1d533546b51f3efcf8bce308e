@@ -1,0 +1,66 @@
+scripts/runs/deps/lf_deps.sh
+  h_ec641ad0782950 7,10-23,25,27
+scripts/runs/deps/swift_deps.sh
+  h_ec641ad0782950 8-19,21-26,28
+src/torchturbo/adapters/msswift/pipeline.py
+  h_ec641ad0782950 89-91,95
+src/torchturbo/adapters/msswift/plugins.py
+  h_ec641ad0782950 49,106,108,111-119,122-123,136
+src/torchturbo/adapters/msswift/trainer.py
+  h_ec641ad0782950 16,20,131-132,150-169,184-188,252-299,333-339,455-458
+src/torchturbo/engine/backends/fsdp2/backend.py
+  h_ec641ad0782950 1764,1797-1798,1821,1863,1935,1939-1942,1976-1977,1992,2033,2044-2049,2057-2064
+src/torchturbo/engine/backends/fsdp2/optimizers/muon.py
+  h_ec641ad0782950 1412-1415
+src/torchturbo/engine/core.py
+  h_ec641ad0782950 9,24-25,202,629-630,659-669,675,691-694,1091,1121-1126,1137,1141-1145,1147-1160,1219-1223,1244
+src/torchturbo/engine/metrics/__init__.py
+  h_ec641ad0782950 13,28,39
+src/torchturbo/engine/metrics/loss.py
+  h_ec641ad0782950 1-75
+src/torchturbo/engine/model_fqn.py
+  h_ec641ad0782950 26-27,192-195
+src/torchturbo/engine/optimizers/muon.py
+  h_ec641ad0782950 374,442,463-466,481-482,484,488,532-534,653-654,657-669,671-674
+src/torchturbo/engine/plugins.py
+  h_ec641ad0782950 156-193,204-209
+src/torchturbo/models/bailing_hybrid/modeling_bailing_moe_v3.py
+  h_ec641ad0782950 834-836,845-847
+src/torchturbo/models/bailing_moe_v3_vl/model.py
+  h_ec641ad0782950 105-109
+src/torchturbo/models/bailing_moe_v3_vl/modeling_bailing_moe_v3_vl.py
+  h_ec641ad0782950 1516-1518,1527-1529
+src/torchturbo/models/bailing_moe_v3_vl/optimizer_recipe.py
+  h_ec641ad0782950 5-6,17,24,39,74,76-121
+src/torchturbo/models/base.py
+  h_ec641ad0782950 136-138,153-155
+tests/engine/backends/fsdp2/test_chunked_loss.py
+  h_ec641ad0782950 5,124-170,515-547
+tests/engine/test_core.py
+  h_ec641ad0782950 549-610,780-813
+tests/engine/test_loss_metrics.py
+  h_ec641ad0782950 1-240
+tests/engine/test_model_fqn.py
+  h_ec641ad0782950 36-53
+tests/engine/test_muon_optimizer.py
+  h_ec641ad0782950 34,379-468,3602,3639,3685,3716,3739,3779,3819
+tests/engine/test_qk_clip_plan.py
+  h_ec641ad0782950 244
+tests/models/bailing_moe_v3_vl/test_expert_bias.py
+  h_ec641ad0782950 1-110
+tests/models/bailing_moe_v3_vl/test_optimizer_recipe.py
+  h_ec641ad0782950 118,129-133
+tests/test_plugins.py
+  h_ec641ad0782950 1,178-230
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "8d6e24d6558d5bb1d533546b51f3efcf8bce308e",
+  "prompts": {},
+  "humans": {
+    "h_ec641ad0782950": {
+      "author": "山诺 <haishan.fhs@antgroup.com>"
+    }
+  }
+}
