@@ -1,0 +1,16 @@
+src/torchturbo/ops/providers/npu/causal_conv1d.py
+  h_ec641ad0782950 32-33,40
+src/torchturbo/ops/providers/npu/gated_delta_rule.py
+  h_ec641ad0782950 41-42,49
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "b2efdc155caa9b650dfe1d92e25c3c6766ef0913",
+  "prompts": {},
+  "humans": {
+    "h_ec641ad0782950": {
+      "author": "山诺 <haishan.fhs@antgroup.com>"
+    }
+  }
+}
