@@ -1,0 +1,54 @@
+scripts/runs/config_example.yaml
+  h_ec641ad0782950 122-126
+src/torchturbo/adapters/llamafactory_v0/trainer.py
+  h_ec641ad0782950 15,68-69
+src/torchturbo/adapters/msswift/trainer.py
+  h_ec641ad0782950 21,187-188
+src/torchturbo/engine/args.py
+  h_ec641ad0782950 121-123,189,573-582,899
+src/torchturbo/engine/backends/fsdp2/backend.py
+  h_ec641ad0782950 53,1854
+src/torchturbo/engine/config.py
+  h_ec641ad0782950 494-500,503-506,1362
+src/torchturbo/engine/core.py
+  h_ec641ad0782950 25,1079,1093-1108,1118,1127-1128,1145
+src/torchturbo/engine/distributed.py
+  h_ec641ad0782950 20-47
+src/torchturbo/engine/utils.py
+  h_ec641ad0782950 83-92
+src/torchturbo/models/deepseek_v4/mtp.py
+  h_ec641ad0782950 19,690,797
+src/torchturbo/models/modules/moe/moe_layer.py
+  h_ec641ad0782950 10,40-41,92-95,189
+src/torchturbo/models/modules/moe/router.py
+  h_ec641ad0782950 251,293-296,310,331,398,411
+tests/adapters/llamafactory_v0/test_native_integration.py
+  h_ec641ad0782950 34,64-67,168-169,171
+tests/adapters/llamafactory_v0/test_trainer.py
+  h_ec641ad0782950 10,100-101,116-132
+tests/adapters/msswift/test_callbacks.py
+  h_ec641ad0782950 15,47,139-147
+tests/engine/test_args.py
+  h_ec641ad0782950 154,159,167-170
+tests/engine/test_core.py
+  h_ec641ad0782950 810,859,867,870-887,954
+tests/engine/test_engine_config_loading.py
+  h_ec641ad0782950 192-203
+tests/models/deepseek_v4/test_mtp.py
+  h_ec641ad0782950 22,411-412,430-433
+tests/models/deepseek_v4/test_mtp_router_padding.py
+  h_ec641ad0782950 19,96-98,102
+tests/models/test_moe_loss.py
+  h_ec641ad0782950 431-502,804-820
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "3ccfb3ab692f66535cc85d11b51a985d559460f5",
+  "prompts": {},
+  "humans": {
+    "h_ec641ad0782950": {
+      "author": "山诺 <haishan.fhs@antgroup.com>"
+    }
+  }
+}
