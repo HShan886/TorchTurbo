@@ -1,0 +1,140 @@
+.agents/skills/torchturbo-add-config/SKILL.md
+  h_ec641ad0782950 25-26,106-107,112
+.agents/skills/torchturbo-add-op/SKILL.md
+  h_ec641ad0782950 19
+.agents/skills/torchturbo-add-op/references/integration-workflow.md
+  h_ec641ad0782950 189,203,210,221,228
+src/torchturbo/engine/backends/fsdp2/checkpoint/weight_saver.py
+  h_ec641ad0782950 383
+src/torchturbo/models/bailing_hybrid/modeling_bailing_moe_v3.py
+  h_ec641ad0782950 1245-1246
+src/torchturbo/models/base.py
+  h_ec641ad0782950 11,68-72
+src/torchturbo/models/qwen4_exp/configuration_qwen4_exp.py
+  h_ec641ad0782950 135-136,311-320
+src/torchturbo/models/qwen4_exp/mfu.py
+  h_ec641ad0782950 86,96-111,144
+src/torchturbo/models/qwen4_exp/model.py
+  h_ec641ad0782950 4,20-23,28,31,145,172,185-189,265-274,288
+src/torchturbo/models/qwen4_exp/modeling_qwen4_exp.py
+  h_ec641ad0782950 24,1333-1335,1337,1351-1395,1406,1530,1536,2414,2435,2447-2449,2454-2455,2558,2567-2585,2615
+src/torchturbo/models/qwen4_exp/parallel_plan.py
+  h_ec641ad0782950 71-78
+src/torchturbo/ops/providers/native/causal_conv1d.py
+  h_ec641ad0782950 11-15,17,69-113
+src/torchturbo/ops/providers/native/gated_delta_rule.py
+  h_ec641ad0782950 11-17,19,74-216
+tests/integration_tests/README.md
+  h_ec641ad0782950 1-273
+tests/integration_tests/assets/sft_test/data.json
+  h_ec641ad0782950 1-42
+tests/integration_tests/assets/sft_test/dataset_info.json
+  h_ec641ad0782950 1-10
+tests/integration_tests/assets/tokenizer/bailing_hybrid/tokenizer.json
+  h_ec641ad0782950 1-2058
+tests/integration_tests/assets/tokenizer/bailing_hybrid/tokenizer_config.json
+  h_ec641ad0782950 1-194
+tests/integration_tests/assets/tokenizer/qwen3_5_moe/preprocessor_config.json
+  h_ec641ad0782950 1-21
+tests/integration_tests/assets/tokenizer/qwen3_5_moe/tokenizer.json
+  h_ec641ad0782950 1-2058
+tests/integration_tests/assets/tokenizer/qwen3_5_moe/tokenizer_config.json
+  h_ec641ad0782950 1-192
+tests/integration_tests/assets/tokenizer/qwen3_5_moe/video_preprocessor_config.json
+  h_ec641ad0782950 1-21
+tests/integration_tests/cases/bailing_v3/sft_16npu/config.yaml
+  h_ec641ad0782950 1-80
+tests/integration_tests/cases/bailing_v3/sft_16npu/golden_values_npu.json
+  h_ec641ad0782950 1-128
+tests/integration_tests/cases/qwen3_5_moe/sft_2cpu/config.yaml
+  h_ec641ad0782950 1-105
+tests/integration_tests/cases/qwen3_5_moe/sft_2cpu/golden_values_cpu.json
+  h_ec641ad0782950 1-152
+tests/integration_tests/cases/qwen3_5_moe/sft_2npu/config.yaml
+  h_ec641ad0782950 1-112
+tests/integration_tests/cases/qwen3_5_moe/sft_2npu/golden_values_npu.json
+  h_ec641ad0782950 1-162
+tests/integration_tests/checkpoint_generator.py
+  h_ec641ad0782950 1-175
+tests/integration_tests/metrics_comparer.py
+  h_ec641ad0782950 1-218
+tests/integration_tests/run_test.py
+  h_ec641ad0782950 1-46
+tests/integration_tests/suites.py
+  h_ec641ad0782950 1-118
+tests/integration_tests/workflow.py
+  h_ec641ad0782950 1-411
+tests/unit_tests/adapters/msswift/test_launcher.py
+  h_ec641ad0782950 10
+tests/unit_tests/engine/backends/fsdp2/test_cpu_offload_grad_scaling.py
+  h_ec641ad0782950 80,91
+tests/unit_tests/engine/test_engine_config_loading.py
+  h_ec641ad0782950 945
+tests/unit_tests/engine/test_muon_optimizer.py
+  h_ec641ad0782950 3423
+tests/unit_tests/models/deepseek_v4/compare_smla_loss_gn.py
+  h_ec641ad0782950 10,12,14,33
+tests/unit_tests/models/deepseek_v4/run_alignment.py
+  h_ec641ad0782950 8-11,24,28-34
+tests/unit_tests/models/deepseek_v4/test_alignment.py
+  h_ec641ad0782950 5,12,14,35-36
+tests/unit_tests/models/deepseek_v4/test_checkpoint_smoke.py
+  h_ec641ad0782950 6,27
+tests/unit_tests/models/deepseek_v4/test_moe_ops.py
+  h_ec641ad0782950 29
+tests/unit_tests/models/deepseek_v4/test_ops_precision.py
+  h_ec641ad0782950 9,33
+tests/unit_tests/models/deepseek_v4/test_post_attention_hc_ops.py
+  h_ec641ad0782950 20
+tests/unit_tests/models/deepseek_v4/test_sp_kv_grad.py
+  h_ec641ad0782950 10
+tests/unit_tests/models/deepseek_v4/test_turbo_vs_base_precision.py
+  h_ec641ad0782950 23
+tests/unit_tests/models/modules/test_cpu_resident.py
+  h_ec641ad0782950 25
+tests/unit_tests/models/qwen4_exp/test_mfu.py
+  h_ec641ad0782950 32-47
+tests/unit_tests/models/qwen4_exp/test_mtp.py
+  h_ec641ad0782950 1-449
+tests/unit_tests/models/qwen4_exp/test_multimodal.py
+  h_ec641ad0782950 42,44,64,97,106-107
+tests/unit_tests/models/qwen4_exp/test_multimodal_distributed.py
+  h_ec641ad0782950 31,57,62,64,98,101-103,105,177-178,186-187,195,229-230,256,258,262
+tests/unit_tests/models/qwen4_exp/test_parallel_plan.py
+  h_ec641ad0782950 31-35,37-38,51-52
+tests/unit_tests/models/qwen4_exp/test_reference.py
+  h_ec641ad0782950 13
+tests/unit_tests/models/test_moe_adapter_config.py
+  h_ec641ad0782950 16
+tests/unit_tests/models/test_moonep_distributed_training.py
+  h_ec641ad0782950 14-15
+tests/unit_tests/models/test_moonep_distributed_training_npu.py
+  h_ec641ad0782950 10-11
+tests/unit_tests/models/test_virtual_expert_load_balancer.py
+  h_ec641ad0782950 24
+tests/unit_tests/ops/npu/conftest.py
+  h_ec641ad0782950 3
+tests/unit_tests/runtime/test_npu_shmem.py
+  h_ec641ad0782950 12
+tests/unit_tests/scripts/test_dcp_to_hf.py
+  h_ec641ad0782950 19
+tests/unit_tests/scripts/test_dequant.py
+  h_ec641ad0782950 13
+tests/unit_tests/scripts/test_dpo_scripts.py
+  h_ec641ad0782950 7
+tests/unit_tests/scripts/test_merge_lora_adapter.py
+  h_ec641ad0782950 15
+tests/unit_tests/test_plugins.py
+  h_ec641ad0782950 13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "869da751d7326912e8f491c20a0eef9014acc24e",
+  "prompts": {},
+  "humans": {
+    "h_ec641ad0782950": {
+      "author": "山诺 <haishan.fhs@antgroup.com>"
+    }
+  }
+}

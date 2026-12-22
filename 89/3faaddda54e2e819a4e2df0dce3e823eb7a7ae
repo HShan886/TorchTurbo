@@ -1,0 +1,16 @@
+src/torchturbo/adapters/msswift/trainer.py
+  h_ec641ad0782950 238-239,241,274-282,286-325,327-330
+tests/unit_tests/adapters/msswift/test_callbacks.py
+  h_ec641ad0782950 124
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "893faaddda54e2e819a4e2df0dce3e823eb7a7ae",
+  "prompts": {},
+  "humans": {
+    "h_ec641ad0782950": {
+      "author": "山诺 <haishan.fhs@antgroup.com>"
+    }
+  }
+}

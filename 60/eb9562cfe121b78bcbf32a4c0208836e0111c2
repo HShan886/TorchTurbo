@@ -1,0 +1,14 @@
+src/torchturbo/engine/optimizers/muon.py
+  h_ec641ad0782950 462-465,468-482,540,544-545,599-603,605-607,609-612,622-623,639
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "60eb9562cfe121b78bcbf32a4c0208836e0111c2",
+  "prompts": {},
+  "humans": {
+    "h_ec641ad0782950": {
+      "author": "山诺 <haishan.fhs@antgroup.com>"
+    }
+  }
+}

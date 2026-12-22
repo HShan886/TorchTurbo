@@ -1,0 +1,44 @@
+src/torchturbo/engine/backends/base.py
+  h_ec641ad0782950 21,194-211
+src/torchturbo/engine/backends/fsdp2/backend.py
+  h_ec641ad0782950 57,1389-1396,1479-1481,1484-1490
+src/torchturbo/engine/backends/fsdp2/expert_bias_communication.py
+  h_ec641ad0782950 1-27
+src/torchturbo/engine/backends/fsdp2/optimizers/memory.py
+  h_ec641ad0782950 21
+src/torchturbo/engine/optimizers/__init__.py
+  h_ec641ad0782950 19-24,35-37,51
+src/torchturbo/engine/optimizers/expert_bias.py
+  h_ec641ad0782950 1,5,10-46,50-57,61-65,69-71,78-79,82-83,86-87,92-99,101-113,116,118-119,123-125,130,134-136,138,140-146,148,151,155-165,167
+src/torchturbo/engine/optimizers/muon.py
+  h_ec641ad0782950 319,594
+src/torchturbo/models/deepseek_v4/mtp.py
+  h_ec641ad0782950 19,688,691,796,799
+src/torchturbo/models/modules/moe/router.py
+  h_ec641ad0782950 165-175
+tests/unit_tests/adapters/llamafactory_v0/test_native_integration.py
+  h_ec641ad0782950 164
+tests/unit_tests/adapters/llamafactory_v0/test_trainer.py
+  h_ec641ad0782950 99
+tests/unit_tests/engine/backends/fsdp2/test_expert_bias.py
+  h_ec641ad0782950 15,17,37-46,49-52,57-66,200-204
+tests/unit_tests/engine/test_muon_optimizer.py
+  h_ec641ad0782950 379,388,403
+tests/unit_tests/engine/test_qk_clip_plan.py
+  h_ec641ad0782950 189
+tests/unit_tests/models/deepseek_v4/test_mtp.py
+  h_ec641ad0782950 22
+tests/unit_tests/models/deepseek_v4/test_mtp_router_padding.py
+  h_ec641ad0782950 19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "8dd393376686913d0f377b42c29c3dd06112e79b",
+  "prompts": {},
+  "humans": {
+    "h_ec641ad0782950": {
+      "author": "山诺 <haishan.fhs@antgroup.com>"
+    }
+  }
+}
