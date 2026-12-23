@@ -1,0 +1,26 @@
+src/torchturbo/engine/backends/base.py
+  h_ec641ad0782950 195
+src/torchturbo/engine/backends/fsdp2/backend.py
+  h_ec641ad0782950 1478,1486,1497
+src/torchturbo/engine/backends/fsdp2/optimizers/memory.py
+  h_ec641ad0782950 108,118,205-206,243-244
+src/torchturbo/engine/optimizers/expert_bias.py
+  h_ec641ad0782950 19-24,27,30,32,35-38,85-87,89,91-95,99,112,125,150,155-156,161-162,173,178
+src/torchturbo/models/modules/moe/router.py
+  h_ec641ad0782950 127,165-166,171-172,180-183,187-191,385,395-397
+tests/unit_tests/engine/backends/fsdp2/test_activation_checkpointing.py
+  h_ec641ad0782950 167-170
+tests/unit_tests/engine/backends/fsdp2/test_expert_bias.py
+  h_ec641ad0782950 82,89,101,144-148,154-155,241,243,247
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "b366908454392b9861d0b37b1789f4e8891a559c",
+  "prompts": {},
+  "humans": {
+    "h_ec641ad0782950": {
+      "author": "山诺 <haishan.fhs@antgroup.com>"
+    }
+  }
+}
