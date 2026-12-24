@@ -1,0 +1,14 @@
+src/torchturbo/engine/core.py
+  h_ec641ad0782950 1126-1128
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "f255303db48b86d0420327588329343e1e242c53",
+  "prompts": {},
+  "humans": {
+    "h_ec641ad0782950": {
+      "author": "山诺 <haishan.fhs@antgroup.com>"
+    }
+  }
+}
