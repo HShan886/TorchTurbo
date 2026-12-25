@@ -1,0 +1,14 @@
+src/torchturbo/models/modules/moe/router.py
+  h_d3089620548b76 300,342-346,360,381-385,437,450-454
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "b1eb8ebd1205b80debac4134b09df2b7c2b8fb47",
+  "prompts": {},
+  "humans": {
+    "h_d3089620548b76": {
+      "author": "HShan886 <hndxvon@163.com>"
+    }
+  }
+}
